@@ -11,25 +11,18 @@ header{background:#1a1a2e;color:white;padding:0.75rem 1.5rem;display:flex;align-
 header h1{font-size:1.1rem;font-weight:700;}
 .login-bar{display:flex;align-items:center;gap:0.5rem;font-size:0.85rem;}
 .login-bar select{padding:0.3rem 0.6rem;border-radius:6px;border:none;font-size:0.85rem;background:#2c2c4e;color:white;cursor:pointer;}
-
-/* Category nav */
-.cat-nav{background:#22223b;display:flex;gap:0;border-bottom:2px solid #333;}
+.cat-nav{background:#22223b;display:flex;}
 .cat-tab{padding:0.7rem 1.5rem;color:#aab;cursor:pointer;font-size:0.9rem;font-weight:600;border:none;background:none;transition:all 0.2s;border-bottom:3px solid transparent;margin-bottom:-2px;}
 .cat-tab:hover{color:white;}
 .cat-tab.active{color:white;border-bottom:3px solid #4fc3f7;}
-
-/* Sub-type nav */
-.sub-nav{background:#2c2c4e;display:flex;gap:0;padding:0 1rem;flex-wrap:wrap;}
-.sub-tab{padding:0.5rem 1.1rem;color:#99a;cursor:pointer;font-size:0.83rem;font-weight:600;border:none;background:none;transition:all 0.2s;border-bottom:3px solid transparent;margin-bottom:-1px;}
+.sub-nav{background:#2c2c4e;display:flex;padding:0 1rem;flex-wrap:wrap;}
+.sub-tab{padding:0.5rem 1.1rem;color:#99a;cursor:pointer;font-size:0.83rem;font-weight:600;border:none;background:none;transition:all 0.2s;border-bottom:3px solid transparent;}
 .sub-tab:hover{color:white;}
 .sub-tab.active{color:white;border-bottom:3px solid #81d4fa;}
-
-/* Status filter */
-.status-nav{background:white;border-bottom:1px solid #e0e0e0;display:flex;gap:0;padding:0 1rem;flex-wrap:wrap;}
+.status-nav{background:white;border-bottom:1px solid #e0e0e0;display:flex;padding:0 1rem;flex-wrap:wrap;}
 .status-tab{padding:0.55rem 1rem;color:#888;cursor:pointer;font-size:0.82rem;font-weight:600;border:none;background:none;transition:all 0.2s;border-bottom:3px solid transparent;white-space:nowrap;}
 .status-tab:hover{color:#1a1a2e;}
 .status-tab.active{color:#1a1a2e;border-bottom:3px solid #1a1a2e;}
-
 .container{max-width:1200px;margin:0 auto;padding:1.5rem 1rem;}
 .top-bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.25rem;flex-wrap:wrap;gap:1rem;}
 .stats{display:flex;gap:0.75rem;flex-wrap:wrap;}
@@ -40,7 +33,6 @@ header h1{font-size:1.1rem;font-weight:700;}
 .stat.pr .num{color:#2980b9;}
 .stat.dn .num{color:#27ae60;}
 .stat.br .num{color:#c0392b;}
-
 .btn{background:#1a1a2e;color:white;border:none;padding:0.5rem 1rem;border-radius:7px;cursor:pointer;font-size:0.83rem;font-weight:500;transition:background 0.2s;}
 .btn:hover{background:#2c2c4e;}
 .btn.sec{background:white;color:#1a1a2e;border:1px solid #ccc;}
@@ -51,9 +43,6 @@ header h1{font-size:1.1rem;font-weight:700;}
 .btn.yel:hover{background:#f1c40f;}
 .btn.pur{background:#8e44ad;}
 .btn.pur:hover{background:#9b59b6;}
-.btn.red{background:#c0392b;}
-.btn.red:hover{background:#e74c3c;}
-
 .card{background:white;border-radius:12px;border:1px solid #e0e0e0;padding:1.25rem;margin-bottom:1rem;transition:box-shadow 0.2s;}
 .card:hover{box-shadow:0 4px 12px rgba(0,0,0,0.08);}
 .card-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;}
@@ -61,12 +50,10 @@ header h1{font-size:1.1rem;font-weight:700;}
 .card-title{font-size:1rem;font-weight:700;}
 .card-right{display:flex;flex-direction:column;align-items:flex-end;gap:0.4rem;}
 .badges-row{display:flex;gap:0.4rem;flex-wrap:wrap;justify-content:flex-end;}
-
 .badge{padding:0.22rem 0.65rem;border-radius:20px;font-size:0.72rem;font-weight:700;white-space:nowrap;}
 .badge.open{background:#fdebd0;color:#e67e22;}
 .badge.ack{background:#d6eaf8;color:#2980b9;}
 .badge.onsite{background:#d5f5e3;color:#27ae60;}
-.badge.action{background:#e8f5e9;color:#1b5e20;}
 .badge.closed{background:#eaecee;color:#555;}
 .badge.escalated{background:#f9ebff;color:#8e44ad;}
 .badge.parts{background:#fff3cd;color:#856404;}
@@ -77,13 +64,11 @@ header h1{font-size:1.1rem;font-weight:700;}
 .badge.buses{background:#f3e5f5;color:#4a148c;}
 .badge.trams{background:#e0f7fa;color:#006064;}
 .badge.hhd{background:#fff8e1;color:#e65100;}
-
 .sla-badge{font-size:0.72rem;font-weight:700;padding:0.22rem 0.65rem;border-radius:20px;white-space:nowrap;}
 .sla-ok{background:#d5f5e3;color:#27ae60;}
 .sla-warn{background:#fff3cd;color:#856404;}
 .sla-breach{background:#fdecea;color:#c0392b;}
 .sla-met{background:#d5f5e3;color:#27ae60;}
-
 .meta{font-size:0.8rem;color:#666;margin-bottom:0.6rem;display:flex;flex-wrap:wrap;gap:0.75rem;}
 .fault{font-size:0.87rem;color:#333;background:#f8f8f8;border-radius:8px;padding:0.6rem 0.9rem;border-left:3px solid #1a1a2e;margin-bottom:0.75rem;}
 .section-label{font-size:0.72rem;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:0.4rem;margin-top:0.75rem;}
@@ -95,9 +80,10 @@ header h1{font-size:1.1rem;font-weight:700;}
 .actions-row{display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.75rem;}
 .workflow-row{background:#f8f9fa;border-radius:8px;padding:0.75rem;margin-top:0.75rem;}
 .workflow-row select{padding:0.4rem 0.6rem;border:1px solid #ccc;border-radius:7px;font-size:0.83rem;margin-bottom:0.4rem;width:100%;}
+.workflow-row textarea{width:100%;padding:0.5rem 0.75rem;border:1px solid #ccc;border-radius:7px;font-size:0.83rem;font-family:inherit;resize:vertical;min-height:70px;margin-bottom:0.4rem;}
 .ack-info{font-size:0.82rem;color:#2980b9;font-weight:600;margin-bottom:0.4rem;}
 .standby-info{font-size:0.82rem;color:#c2185b;font-weight:600;margin-bottom:0.4rem;}
-
+.req{font-size:0.72rem;color:#c0392b;margin-left:4px;}
 .modal-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:200;align-items:center;justify-content:center;}
 .modal-backdrop.open{display:flex;}
 .modal{background:white;border-radius:14px;padding:1.75rem;width:100%;max-width:520px;margin:1rem;max-height:90vh;overflow-y:auto;}
@@ -126,15 +112,13 @@ header h1{font-size:1.1rem;font-weight:700;}
   </div>
 </header>
 
-<!-- Level 1: Category -->
 <div class="cat-nav">
   <button class="cat-tab active" onclick="selectCat('CVTS',this)">🚆 CVTS</button>
   <button class="cat-tab" onclick="selectCat('ANZ',this)">🏦 ANZ</button>
   <button class="cat-tab" onclick="selectCat('Fiserv',this)">💳 Fiserv</button>
 </div>
 
-<!-- Level 2: Sub-type (only for CVTS) -->
-<div class="sub-nav" id="sub-nav" style="display:none;">
+<div class="sub-nav" id="sub-nav">
   <button class="sub-tab active" onclick="selectSub('All',this)">All</button>
   <button class="sub-tab" onclick="selectSub('Trains',this)">🚆 Trains</button>
   <button class="sub-tab" onclick="selectSub('Buses',this)">🚌 Buses</button>
@@ -142,13 +126,11 @@ header h1{font-size:1.1rem;font-weight:700;}
   <button class="sub-tab" onclick="selectSub('HHD',this)">📱 HHD</button>
 </div>
 
-<!-- Level 3: Status -->
 <div class="status-nav">
   <button class="status-tab active" onclick="selectStatus('all',this)">All</button>
   <button class="status-tab" onclick="selectStatus('open',this)">Open</button>
   <button class="status-tab" onclick="selectStatus('acknowledged',this)">Acknowledged</button>
   <button class="status-tab" onclick="selectStatus('onsite',this)">Onsite</button>
-  <button class="status-tab" onclick="selectStatus('action',this)">Action Taken</button>
   <button class="status-tab" onclick="selectStatus('escalated',this)">Escalated</button>
   <button class="status-tab" onclick="selectStatus('parts',this)">Parts Pending</button>
   <button class="status-tab" onclick="selectStatus('closed',this)">Closed</button>
@@ -167,7 +149,6 @@ header h1{font-size:1.1rem;font-weight:700;}
   <div id="orders-grid"></div>
 </div>
 
-<!-- Modal -->
 <div class="modal-backdrop" id="modal">
   <div class="modal">
     <h2>New Work Order</h2>
@@ -219,9 +200,7 @@ function formatTime(ts){const d=new Date(ts);return d.getHours().toString().padS
 function formatDateTime(ts){const d=new Date(ts);return d.toLocaleDateString('en-AU')+' '+formatTime(ts);}
 function currentUser(){return document.getElementById('current-user').value;}
 
-let activeCat='CVTS';
-let activeSub='All';
-let activeStatus='all';
+let activeCat='CVTS',activeSub='All',activeStatus='all';
 
 function selectCat(cat,btn){
   activeCat=cat;activeSub='All';activeStatus='all';
@@ -250,34 +229,66 @@ function selectStatus(status,btn){
 }
 
 let orders=[
-  {id:'WO-001',cat:'CVTS',sub:'Trains',station:'Flinders Street Station — Gate 3',fault:'Ticket validation terminal not reading myki cards. Screen shows error E04.',status:'acknowledged',created:Date.now()-1000*60*90,acknowledgedBy:'Usama Azmat',acknowledgedAt:Date.now()-1000*60*85,standbyBy:null,onsiteAt:null,actionTaken:null,outcome:null,partPending:null,slaStatus:'active',notes:[{text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*90)},{text:'Acknowledged by Usama Azmat',auto:true,by:'System',time:formatTime(Date.now()-1000*60*85)},{text:'Heading to site now.',auto:false,by:'Usama Azmat',time:formatTime(Date.now()-1000*60*80)}]},
-  {id:'WO-002',cat:'CVTS',sub:'Buses',station:'Southern Cross Station — Bus Bay 4',fault:'Fare gate not opening after valid tap. Mechanical actuator suspected.',status:'open',created:Date.now()-1000*60*30,acknowledgedBy:null,acknowledgedAt:null,standbyBy:null,onsiteAt:null,actionTaken:null,outcome:null,partPending:null,slaStatus:'active',notes:[{text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*30)}]},
-  {id:'WO-003',cat:'ANZ',sub:null,station:'ANZ Branch — Collins Street',fault:'ATM cash dispenser unit jammed. Out of service.',status:'closed',created:Date.now()-1000*60*60*5,acknowledgedBy:'Sarah Chen',acknowledgedAt:Date.now()-1000*60*60*4,standbyBy:null,onsiteAt:Date.now()-1000*60*60*3.5,actionTaken:'Adjusted',outcome:'closed',partPending:null,slaStatus:'met',notes:[{text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*60*5)},{text:'Acknowledged by Sarah Chen',auto:true,by:'System',time:formatTime(Date.now()-1000*60*60*4)},{text:'Onsite at '+formatTime(Date.now()-1000*60*60*3.5),auto:true,by:'System',time:formatTime(Date.now()-1000*60*60*3.5)},{text:'Cash dispenser jam cleared. Unit tested and back in service.',auto:false,by:'Sarah Chen',time:formatTime(Date.now()-1000*60*60*3)},{text:'Action taken: Adjusted. Job Closed.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*60*2.8)}]},
-  {id:'WO-004',cat:'CVTS',sub:'Trams',station:'Melbourne Central — Tram Stop 19',fault:'Tram stop validator unit completely offline. No power.',status:'escalated',created:Date.now()-1000*60*200,acknowledgedBy:'Marcus Webb',acknowledgedAt:Date.now()-1000*60*195,standbyBy:null,onsiteAt:Date.now()-1000*60*180,actionTaken:'Reset / Reboot',outcome:'escalated',partPending:null,slaStatus:'breached',notes:[{text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*200)},{text:'Acknowledged by Marcus Webb',auto:true,by:'System',time:formatTime(Date.now()-1000*60*195)},{text:'Onsite at '+formatTime(Date.now()-1000*60*180),auto:true,by:'System',time:formatTime(Date.now()-1000*60*180)},{text:'Unit has no power at all. Checked fuses — fault not resolvable at field level.',auto:false,by:'Marcus Webb',time:formatTime(Date.now()-1000*60*170)},{text:'Action taken: Reset / Reboot. Job Escalated by Marcus Webb.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*165)}]},
-  {id:'WO-005',cat:'Fiserv',sub:null,station:'Fiserv — Bourke Street Kiosk',fault:'Payment terminal rejecting all card transactions.',status:'parts',created:Date.now()-1000*60*60,acknowledgedBy:'Priya Nair',acknowledgedAt:Date.now()-1000*60*55,standbyBy:null,onsiteAt:Date.now()-1000*60*40,actionTaken:'Tested',outcome:'parts',partPending:'EFTPOS Machine',slaStatus:'met',notes:[{text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*60)},{text:'Acknowledged by Priya Nair',auto:true,by:'System',time:formatTime(Date.now()-1000*60*55)},{text:'Onsite at '+formatTime(Date.now()-1000*60*40),auto:true,by:'System',time:formatTime(Date.now()-1000*60*40)},{text:'EFTPOS terminal hardware fault confirmed. Needs replacement.',auto:false,by:'Priya Nair',time:formatTime(Date.now()-1000*60*35)},{text:'Action taken: Tested. Parts Pending: EFTPOS Machine.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*30)}]},
-  {id:'WO-006',cat:'CVTS',sub:'HHD',station:'Melbourne Central — Field Tech HHD',fault:'Handheld device not syncing with backend. App crashing on login.',status:'onsite',created:Date.now()-1000*60*45,acknowledgedBy:'Jordan Mills',acknowledgedAt:Date.now()-1000*60*40,standbyBy:null,onsiteAt:Date.now()-1000*60*20,actionTaken:null,outcome:null,partPending:null,slaStatus:'active',notes:[{text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*45)},{text:'Acknowledged by Jordan Mills',auto:true,by:'System',time:formatTime(Date.now()-1000*60*40)},{text:'Onsite at '+formatTime(Date.now()-1000*60*20),auto:true,by:'System',time:formatTime(Date.now()-1000*60*20)}]}
+  {id:'WO-001',cat:'CVTS',sub:'Trains',station:'Flinders Street Station — Gate 3',fault:'Ticket validation terminal not reading myki cards. Screen shows error E04.',status:'acknowledged',created:Date.now()-1000*60*90,acknowledgedBy:'Usama Azmat',acknowledgedAt:Date.now()-1000*60*85,standbyBy:null,onsiteAt:null,actionTaken:null,outcome:null,partPending:null,slaStatus:'active',notes:[
+    {text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*90)},
+    {text:'Acknowledged by Usama Azmat',auto:true,by:'System',time:formatTime(Date.now()-1000*60*85)},
+    {text:'Heading to site now.',auto:false,by:'Usama Azmat',time:formatTime(Date.now()-1000*60*80)}
+  ]},
+  {id:'WO-002',cat:'CVTS',sub:'Buses',station:'Southern Cross Station — Bus Bay 4',fault:'Fare gate not opening after valid tap. Mechanical actuator suspected.',status:'open',created:Date.now()-1000*60*30,acknowledgedBy:null,acknowledgedAt:null,standbyBy:null,onsiteAt:null,actionTaken:null,outcome:null,partPending:null,slaStatus:'active',notes:[
+    {text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*30)}
+  ]},
+  {id:'WO-003',cat:'ANZ',sub:null,station:'ANZ Branch — Collins Street',fault:'ATM cash dispenser unit jammed. Out of service.',status:'closed',created:Date.now()-1000*60*60*5,acknowledgedBy:'Sarah Chen',acknowledgedAt:Date.now()-1000*60*60*4,standbyBy:null,onsiteAt:Date.now()-1000*60*60*3.5,actionTaken:'Adjusted',outcome:'closed',partPending:null,slaStatus:'met',notes:[
+    {text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*60*5)},
+    {text:'Acknowledged by Sarah Chen',auto:true,by:'System',time:formatTime(Date.now()-1000*60*60*4)},
+    {text:'Onsite at '+formatTime(Date.now()-1000*60*60*3.5),auto:true,by:'System',time:formatTime(Date.now()-1000*60*60*3.5)},
+    {text:'Cash dispenser jam cleared. Unit tested and back in service.',auto:false,by:'Sarah Chen',time:formatTime(Date.now()-1000*60*60*3)},
+    {text:'Action taken: Adjusted — Sarah Chen',auto:true,by:'System',time:formatTime(Date.now()-1000*60*60*2.9)},
+    {text:'Issue confirmed resolved after testing.',auto:false,by:'Sarah Chen',time:formatTime(Date.now()-1000*60*60*2.8)},
+    {text:'Job Closed by Sarah Chen.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*60*2.8)}
+  ]},
+  {id:'WO-004',cat:'CVTS',sub:'Trams',station:'Melbourne Central — Tram Stop 19',fault:'Tram stop validator unit completely offline. No power.',status:'escalated',created:Date.now()-1000*60*200,acknowledgedBy:'Marcus Webb',acknowledgedAt:Date.now()-1000*60*195,standbyBy:null,onsiteAt:Date.now()-1000*60*180,actionTaken:'Reset / Reboot',outcome:'escalated',partPending:null,slaStatus:'breached',notes:[
+    {text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*200)},
+    {text:'Acknowledged by Marcus Webb',auto:true,by:'System',time:formatTime(Date.now()-1000*60*195)},
+    {text:'Onsite at '+formatTime(Date.now()-1000*60*180),auto:true,by:'System',time:formatTime(Date.now()-1000*60*180)},
+    {text:'Unit has no power. Checked fuses and cabling — fault not resolvable at field level.',auto:false,by:'Marcus Webb',time:formatTime(Date.now()-1000*60*170)},
+    {text:'Action taken: Reset / Reboot — Marcus Webb',auto:true,by:'System',time:formatTime(Date.now()-1000*60*168)},
+    {text:'Reboot unsuccessful. Requires escalation team.',auto:false,by:'Marcus Webb',time:formatTime(Date.now()-1000*60*166)},
+    {text:'Job Escalated by Marcus Webb.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*165)}
+  ]},
+  {id:'WO-005',cat:'Fiserv',sub:null,station:'Fiserv — Bourke Street Kiosk',fault:'Payment terminal rejecting all card transactions.',status:'parts',created:Date.now()-1000*60*60,acknowledgedBy:'Priya Nair',acknowledgedAt:Date.now()-1000*60*55,standbyBy:null,onsiteAt:Date.now()-1000*60*40,actionTaken:'Tested',outcome:'parts',partPending:'EFTPOS Machine',slaStatus:'met',notes:[
+    {text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*60)},
+    {text:'Acknowledged by Priya Nair',auto:true,by:'System',time:formatTime(Date.now()-1000*60*55)},
+    {text:'Onsite at '+formatTime(Date.now()-1000*60*40),auto:true,by:'System',time:formatTime(Date.now()-1000*60*40)},
+    {text:'EFTPOS terminal hardware fault confirmed. Card reader module unresponsive.',auto:false,by:'Priya Nair',time:formatTime(Date.now()-1000*60*35)},
+    {text:'Action taken: Tested — Priya Nair',auto:true,by:'System',time:formatTime(Date.now()-1000*60*33)},
+    {text:'Unit needs full replacement. Ordering EFTPOS machine.',auto:false,by:'Priya Nair',time:formatTime(Date.now()-1000*60*31)},
+    {text:'Parts Pending: EFTPOS Machine. Logged by Priya Nair.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*30)}
+  ]},
+  {id:'WO-006',cat:'CVTS',sub:'HHD',station:'Melbourne Central — Field Tech HHD Unit',fault:'Handheld device not syncing with backend. App crashing on login.',status:'onsite',created:Date.now()-1000*60*45,acknowledgedBy:'Jordan Mills',acknowledgedAt:Date.now()-1000*60*40,standbyBy:null,onsiteAt:Date.now()-1000*60*20,actionTaken:null,outcome:null,partPending:null,slaStatus:'active',notes:[
+    {text:'Work order created.',auto:true,by:'System',time:formatTime(Date.now()-1000*60*45)},
+    {text:'Acknowledged by Jordan Mills',auto:true,by:'System',time:formatTime(Date.now()-1000*60*40)},
+    {text:'Onsite at '+formatTime(Date.now()-1000*60*20),auto:true,by:'System',time:formatTime(Date.now()-1000*60*20)}
+  ]}
 ];
 
 function getCatBadge(o){
   if(o.cat==='ANZ') return '<span class="badge anz">🏦 ANZ</span>';
   if(o.cat==='Fiserv') return '<span class="badge fiserv">💳 Fiserv</span>';
-  const subMap={Trains:'trains',Buses:'buses',Trams:'trams',HHD:'hhd'};
-  const subIcons={Trains:'🚆',Buses:'🚌',Trams:'🚋',HHD:'📱'};
-  return `<span class="badge cvts">🚆 CVTS</span><span class="badge ${subMap[o.sub]||'trains'}">${subIcons[o.sub]||''} ${o.sub||''}</span>`;
+  const sc={Trains:'trains',Buses:'buses',Trams:'trams',HHD:'hhd'};
+  const si={Trains:'🚆',Buses:'🚌',Trams:'🚋',HHD:'📱'};
+  return '<span class="badge cvts">🚆 CVTS</span><span class="badge '+(sc[o.sub]||'trains')+'">'+(si[o.sub]||'')+' '+(o.sub||'')+'</span>';
 }
-
-function getStatusBadge(status){
-  const map={open:'open',acknowledged:'ack',onsite:'onsite',action:'action',closed:'closed',escalated:'escalated',parts:'parts'};
-  const labels={open:'Open',acknowledged:'Acknowledged',onsite:'Onsite',action:'Action Taken',closed:'Closed',escalated:'Escalated',parts:'Parts Pending'};
-  return `<span class="badge ${map[status]||'open'}">${labels[status]||status}</span>`;
+function getStatusBadge(s){
+  const m={open:'open',acknowledged:'ack',onsite:'onsite',closed:'closed',escalated:'escalated',parts:'parts'};
+  const l={open:'Open',acknowledged:'Acknowledged',onsite:'Onsite',closed:'Closed',escalated:'Escalated',parts:'Parts Pending'};
+  return '<span class="badge '+(m[s]||'open')+'">'+(l[s]||s)+'</span>';
 }
-
 function getSLADisplay(o){
   if(o.slaStatus==='met') return {cls:'sla-met',text:'✅ SLA Met'};
   if(o.slaStatus==='breached') return {cls:'sla-breach',text:'🔴 Breached'};
   if(o.status==='closed'||o.status==='escalated'){
-    const slaMs=getSLAMinutes(o.cat,o.sub)*60*1000;
-    return {cls:(Date.now()-o.created<=slaMs)?'sla-met':'sla-breach',text:(Date.now()-o.created<=slaMs)?'✅ SLA Met':'🔴 Breached'};
+    const ok=(Date.now()-o.created)<=getSLAMinutes(o.cat,o.sub)*60*1000;
+    return {cls:ok?'sla-met':'sla-breach',text:ok?'✅ SLA Met':'🔴 Breached'};
   }
   const slaMs=getSLAMinutes(o.cat,o.sub)*60*1000;
   if(isOnsiteSLA(o.cat)){
@@ -292,9 +303,8 @@ function getSLADisplay(o){
   const mins=Math.floor(rem/60000);
   return {cls:rem<30*60000?'sla-warn':'sla-ok',text:'⏱ '+Math.floor(mins/60)+'h '+(mins%60)+'m remaining'};
 }
-
 function getFilteredOrders(){
-  return orders.filter(o=>{
+  return orders.filter(function(o){
     if(o.cat!==activeCat) return false;
     if(activeCat==='CVTS'&&activeSub!=='All'&&o.sub!==activeSub) return false;
     if(activeStatus!=='all'&&o.status!==activeStatus) return false;
@@ -302,202 +312,221 @@ function getFilteredOrders(){
   });
 }
 
+function buildWorkflow(o,ri){
+  if(o.status==='open'){
+    return '<div class="workflow-row"><div class="section-label">Action Required</div><div class="actions-row"><button class="btn grn" onclick="acknowledge('+ri+')">✅ Acknowledge</button></div></div>';
+  }
+  if(o.status==='acknowledged'){
+    return '<div class="workflow-row">'
+      +(o.acknowledgedBy?'<div class="ack-info">Acknowledged by '+o.acknowledgedBy+'</div>':'')
+      +(o.standbyBy?'<div class="standby-info">Previous tech on standby: '+o.standbyBy+'</div>':'')
+      +'<div class="actions-row">'
+      +'<button class="btn grn" onclick="goOnsite('+ri+')">📍 Mark Onsite</button>'
+      +'<button class="btn yel" onclick="goStandby('+ri+')">⏸ Standby (Can\'t Attend)</button>'
+      +'</div></div>';
+  }
+  if(o.status==='onsite'&&!o.actionTaken){
+    var opts=ACTIONS.map(function(a){return '<option value="'+a+'">'+a+'</option>';}).join('');
+    return '<div class="workflow-row">'
+      +'<div class="ack-info">📍 Onsite at '+formatTime(o.onsiteAt)+' — '+o.acknowledgedBy+'</div>'
+      +'<div class="section-label">Action Taken</div>'
+      +'<select id="action-'+ri+'"><option value="">— Select action taken —</option>'+opts+'</select>'
+      +'<div class="section-label">Notes <span class="req">* Required</span></div>'
+      +'<textarea id="onsite-note-'+ri+'" placeholder="Describe what you found and what was done..."></textarea>'
+      +'<div class="actions-row"><button class="btn grn" onclick="submitAction('+ri+')">Submit Action</button></div>'
+      +'</div>';
+  }
+  if(o.status==='onsite'&&o.actionTaken){
+    var parts=PARTS.map(function(p){return '<option value="'+p+'">'+p+'</option>';}).join('');
+    return '<div class="workflow-row">'
+      +'<div class="ack-info">✅ Action taken: '+o.actionTaken+'</div>'
+      +'<div class="section-label">Outcome</div>'
+      +'<select id="outcome-'+ri+'" onchange="toggleParts('+ri+')">'
+      +'<option value="">— Select outcome —</option>'
+      +'<option value="closed">Closed — Issue Rectified</option>'
+      +'<option value="escalated">Escalated</option>'
+      +'<option value="parts">Parts Pending</option>'
+      +'</select>'
+      +'<div id="parts-group-'+ri+'" style="display:none;margin-top:0.5rem;"><select id="part-'+ri+'">'+parts+'</select></div>'
+      +'<div class="section-label">Notes <span class="req">* Required</span></div>'
+      +'<textarea id="outcome-note-'+ri+'" placeholder="Add notes about the outcome..."></textarea>'
+      +'<div class="actions-row"><button class="btn grn" onclick="submitOutcome('+ri+')">Submit Outcome</button></div>'
+      +'</div>';
+  }
+  if(o.status==='escalated'){
+    var opts=ACTIONS.map(function(a){return '<option value="'+a+'">'+a+'</option>';}).join('');
+    return '<div class="workflow-row">'
+      +'<div class="ack-info">🔺 Escalated — Escalation Team Action Required</div>'
+      +'<div class="section-label">Action Taken</div>'
+      +'<select id="esc-action-'+ri+'"><option value="">— Select action taken —</option>'+opts+'</select>'
+      +'<div class="section-label">Notes <span class="req">* Required before closing</span></div>'
+      +'<textarea id="esc-note-'+ri+'" placeholder="Describe what the escalation team did..."></textarea>'
+      +'<div class="actions-row"><button class="btn pur" onclick="closeEscalated('+ri+')">Close Job</button></div>'
+      +'</div>';
+  }
+  if(o.status==='parts'){
+    return '<div class="workflow-row">'
+      +'<div class="ack-info">🔧 Parts Pending: '+o.partPending+'</div>'
+      +'<div class="section-label">Acknowledge when parts arrive to continue</div>'
+      +'<div class="actions-row"><button class="btn grn" onclick="acknowledge('+ri+')">✅ Acknowledge (Parts Arrived)</button></div>'
+      +'</div>';
+  }
+  return '';
+}
+
 function render(){
-  // Update SLA
-  orders.forEach(o=>{
+  orders.forEach(function(o){
     if(o.status==='closed') return;
-    const slaMs=getSLAMinutes(o.cat,o.sub)*60*1000;
+    var slaMs=getSLAMinutes(o.cat,o.sub)*60*1000;
     if(isOnsiteSLA(o.cat)){if(!o.onsiteAt&&Date.now()-o.created>slaMs) o.slaStatus='breached';}
     else{if(Date.now()-o.created>slaMs) o.slaStatus='breached';}
   });
-
-  // Stats based on current category view
-  const catOrders=orders.filter(o=>o.cat===activeCat&&(activeCat!=='CVTS'||activeSub==='All'||o.sub===activeSub));
-  document.getElementById('c-open').textContent=catOrders.filter(o=>o.status==='open').length;
-  document.getElementById('c-active').textContent=catOrders.filter(o=>['acknowledged','onsite','action','parts'].includes(o.status)).length;
-  document.getElementById('c-closed').textContent=catOrders.filter(o=>o.status==='closed'||o.status==='escalated').length;
-  document.getElementById('c-breach').textContent=catOrders.filter(o=>o.slaStatus==='breached').length;
-
-  const filtered=getFilteredOrders();
-  const grid=document.getElementById('orders-grid');
+  var catOrders=orders.filter(function(o){return o.cat===activeCat&&(activeCat!=='CVTS'||activeSub==='All'||o.sub===activeSub);});
+  document.getElementById('c-open').textContent=catOrders.filter(function(o){return o.status==='open';}).length;
+  document.getElementById('c-active').textContent=catOrders.filter(function(o){return ['acknowledged','onsite','parts'].includes(o.status);}).length;
+  document.getElementById('c-closed').textContent=catOrders.filter(function(o){return o.status==='closed'||o.status==='escalated';}).length;
+  document.getElementById('c-breach').textContent=catOrders.filter(function(o){return o.slaStatus==='breached';}).length;
+  var filtered=getFilteredOrders();
+  var grid=document.getElementById('orders-grid');
   if(filtered.length===0){grid.innerHTML='<div class="empty">No work orders found.</div>';return;}
-
-  grid.innerHTML=filtered.map(o=>{
-    const ri=orders.indexOf(o);
-    const sla=getSLADisplay(o);
-    let wf='';
-
-    if(o.status==='open'){
-      wf=`<div class="workflow-row"><div class="section-label">Action Required</div><div class="actions-row"><button class="btn grn" onclick="acknowledge(${ri})">✅ Acknowledge</button></div></div>`;
-    }
-    if(o.status==='acknowledged'){
-      wf=`<div class="workflow-row">
-        ${o.acknowledgedBy?`<div class="ack-info">Acknowledged by ${o.acknowledgedBy}</div>`:''}
-        ${o.standbyBy?`<div class="standby-info">Previous tech on standby: ${o.standbyBy}</div>`:''}
-        <div class="actions-row">
-          <button class="btn grn" onclick="goOnsite(${ri})">📍 Mark Onsite</button>
-          <button class="btn yel" onclick="goStandby(${ri})">⏸ Standby (Can't Attend)</button>
-        </div></div>`;
-    }
-    if(o.status==='onsite'){
-      wf=`<div class="workflow-row">
-        <div class="ack-info">📍 Onsite at ${formatTime(o.onsiteAt)} — ${o.acknowledgedBy}</div>
-        <div class="section-label">Select Action Taken</div>
-        <select id="action-${ri}">
-          <option value="">— Select action taken —</option>
-          ${ACTIONS.map(a=>`<option value="${a}">${a}</option>`).join('')}
-        </select>
-        <div class="actions-row"><button class="btn grn" onclick="submitAction(${ri})">Submit Action</button></div>
-      </div>`;
-    }
-    if(o.status==='action'){
-      wf=`<div class="workflow-row">
-        <div class="ack-info">✅ Action taken: ${o.actionTaken}</div>
-        <div class="section-label">Select Outcome</div>
-        <select id="outcome-${ri}" onchange="toggleParts(${ri})">
-          <option value="">— Select outcome —</option>
-          <option value="closed">Closed — Issue Rectified</option>
-          <option value="escalated">Escalated</option>
-          <option value="parts">Parts Pending</option>
-        </select>
-        <div id="parts-group-${ri}" style="display:none;margin-top:0.5rem;">
-          <select id="part-${ri}">${PARTS.map(p=>`<option value="${p}">${p}</option>`).join('')}</select>
-        </div>
-        <div class="actions-row"><button class="btn grn" onclick="submitOutcome(${ri})">Submit Outcome</button></div>
-      </div>`;
-    }
-    if(o.status==='escalated'){
-      wf=`<div class="workflow-row">
-        <div class="ack-info">🔺 Escalated — Escalation Team Action Required</div>
-        <div class="section-label">Escalation Action Taken</div>
-        <select id="esc-action-${ri}"><option value="">— Select action taken —</option>${ACTIONS.map(a=>`<option value="${a}">${a}</option>`).join('')}</select>
-        <div class="actions-row"><button class="btn pur" onclick="closeEscalated(${ri})">Close Job</button></div>
-      </div>`;
-    }
-    if(o.status==='parts'){
-      wf=`<div class="workflow-row">
-        <div class="ack-info">🔧 Parts Pending: ${o.partPending}</div>
-        <div class="section-label">Acknowledge when parts arrive to continue</div>
-        <div class="actions-row"><button class="btn grn" onclick="acknowledge(${ri})">✅ Acknowledge (Parts Arrived)</button></div>
-      </div>`;
-    }
-
-    const notesHTML=o.notes.map(n=>`<div class="note-item ${n.auto?'note-auto':''}">${n.text}<div class="note-meta">— ${n.by}, ${n.time}</div></div>`).join('');
-
-    return `<div class="card">
-      <div class="card-top">
-        <div><div class="card-id">${o.id} · ${formatDateTime(o.created)}</div><div class="card-title">${o.station}</div></div>
-        <div class="card-right">
-          <div class="badges-row">${getCatBadge(o)}${getStatusBadge(o.status)}</div>
-          <span class="sla-badge ${sla.cls}">${sla.text}</span>
-        </div>
-      </div>
-      <div class="meta">
-        <span>👤 ${o.acknowledgedBy||'Unassigned'}</span>
-        <span>📋 ${o.notes.filter(n=>!n.auto).length} tech note(s)</span>
-      </div>
-      <div class="fault">${o.fault}</div>
-      <div class="section-label">Notes Log</div>
-      <div>${notesHTML}</div>
-      <div class="add-note"><input type="text" id="note-input-${ri}" placeholder="Add a note at any time..."/><button class="btn sec" onclick="addNote(${ri})">Add Note</button></div>
-      ${wf}
-    </div>`;
+  grid.innerHTML=filtered.map(function(o){
+    var ri=orders.indexOf(o);
+    var sla=getSLADisplay(o);
+    var notesHTML=o.notes.map(function(n){
+      return '<div class="note-item '+(n.auto?'note-auto':'')+'">'+n.text.replace(/\n/g,'<br/>')+'<div class="note-meta">— '+n.by+', '+n.time+'</div></div>';
+    }).join('');
+    return '<div class="card">'
+      +'<div class="card-top">'
+      +'<div><div class="card-id">'+o.id+' · '+formatDateTime(o.created)+'</div><div class="card-title">'+o.station+'</div></div>'
+      +'<div class="card-right"><div class="badges-row">'+getCatBadge(o)+getStatusBadge(o.status)+'</div>'
+      +'<span class="sla-badge '+sla.cls+'">'+sla.text+'</span></div>'
+      +'</div>'
+      +'<div class="meta"><span>👤 '+(o.acknowledgedBy||'Unassigned')+'</span><span>📋 '+o.notes.filter(function(n){return !n.auto;}).length+' tech note(s)</span></div>'
+      +'<div class="fault">'+o.fault+'</div>'
+      +'<div class="section-label">Notes Log</div>'
+      +'<div>'+notesHTML+'</div>'
+      +'<div class="add-note"><input type="text" id="note-input-'+ri+'" placeholder="Add a note at any time..."/><button class="btn sec" onclick="addNote('+ri+')">Add Note</button></div>'
+      +buildWorkflow(o,ri)
+      +'</div>';
   }).join('');
 }
 
 function acknowledge(idx){
-  const user=currentUser();const now=Date.now();
+  var user=currentUser(),now=Date.now();
   orders[idx].status='acknowledged';orders[idx].acknowledgedBy=user;orders[idx].acknowledgedAt=now;orders[idx].standbyBy=null;
   orders[idx].notes.push({text:'Acknowledged by '+user,auto:true,by:'System',time:formatTime(now)});
   render();
 }
 function goStandby(idx){
-  const now=Date.now();const prev=orders[idx].acknowledgedBy;
+  var now=Date.now(),prev=orders[idx].acknowledgedBy;
   orders[idx].standbyBy=prev;
   orders[idx].notes.push({text:prev+' moved to Standby — job returned to Open.',auto:true,by:'System',time:formatTime(now)});
   orders[idx].status='open';orders[idx].acknowledgedBy=null;
   render();
 }
 function goOnsite(idx){
-  const user=currentUser();const now=Date.now();
+  var user=currentUser(),now=Date.now();
   orders[idx].status='onsite';orders[idx].onsiteAt=now;
   orders[idx].notes.push({text:'Onsite at '+formatTime(now)+' — '+user,auto:true,by:'System',time:formatTime(now)});
   if(isOnsiteSLA(orders[idx].cat)) orders[idx].slaStatus='met';
   render();
 }
 function submitAction(idx){
-  const action=document.getElementById('action-'+idx).value;
+  var actionEl=document.getElementById('action-'+idx);
+  var noteEl=document.getElementById('onsite-note-'+idx);
+  if(!actionEl||!noteEl){alert('Something went wrong. Please try again.');return;}
+  var action=actionEl.value;
+  var note=noteEl.value.trim();
   if(!action){alert('Please select an action taken.');return;}
-  const user=currentUser();const now=Date.now();
+  if(!note){alert('Notes are required — please describe what you found and what was done.');return;}
+  var user=currentUser(),now=Date.now();
   orders[idx].actionTaken=action;
-  orders[idx].status='action';
-  orders[idx].notes.push({text:'Action taken: '+action+' — '+user,auto:true,by:'System',time:formatTime(now)});
+  orders[idx].notes.push({text:'Action taken: '+action+'\n'+note,auto:true,by:user,time:formatTime(now)});
   render();
 }
 function toggleParts(idx){
-  const val=document.getElementById('outcome-'+idx).value;
-  const pg=document.getElementById('parts-group-'+idx);
+  var val=document.getElementById('outcome-'+idx).value;
+  var pg=document.getElementById('parts-group-'+idx);
   if(pg) pg.style.display=val==='parts'?'block':'none';
 }
 function submitOutcome(idx){
-  const outcome=document.getElementById('outcome-'+idx).value;
+  var outcomeEl=document.getElementById('outcome-'+idx);
+  var noteEl=document.getElementById('outcome-note-'+idx);
+  if(!outcomeEl||!noteEl){alert('Something went wrong. Please try again.');return;}
+  var outcome=outcomeEl.value;
+  var note=noteEl.value.trim();
   if(!outcome){alert('Please select an outcome.');return;}
-  const user=currentUser();const now=Date.now();
-  const slaMs=getSLAMinutes(orders[idx].cat,orders[idx].sub)*60*1000;
+  if(!note){alert('Notes are required before submitting outcome.');return;}
+  var user=currentUser(),now=Date.now();
+  var slaMs=getSLAMinutes(orders[idx].cat,orders[idx].sub)*60*1000;
   if(outcome==='closed'){
     orders[idx].status='closed';
     orders[idx].slaStatus=(now-orders[idx].created<=slaMs)?'met':'breached';
-    orders[idx].notes.push({text:'Job Closed by '+user+'.',auto:true,by:'System',time:formatTime(now)});
+    orders[idx].notes.push({text:'Job Closed by '+user+'.\n'+note,auto:true,by:user,time:formatTime(now)});
   } else if(outcome==='escalated'){
     orders[idx].status='escalated';
-    orders[idx].notes.push({text:'Job Escalated by '+user+'.',auto:true,by:'System',time:formatTime(now)});
+    orders[idx].notes.push({text:'Job Escalated by '+user+'.\n'+note,auto:true,by:user,time:formatTime(now)});
   } else if(outcome==='parts'){
-    const part=document.getElementById('part-'+idx).value;
+    var part=document.getElementById('part-'+idx).value;
     orders[idx].status='parts';orders[idx].partPending=part;
-    orders[idx].notes.push({text:'Parts Pending: '+part+'. Logged by '+user+'.',auto:true,by:'System',time:formatTime(now)});
+    orders[idx].notes.push({text:'Parts Pending: '+part+'.\n'+note,auto:true,by:user,time:formatTime(now)});
   }
   render();
 }
 function closeEscalated(idx){
-  const action=document.getElementById('esc-action-'+idx).value;
+  var actionEl=document.getElementById('esc-action-'+idx);
+  var noteEl=document.getElementById('esc-note-'+idx);
+  if(!actionEl||!noteEl){alert('Something went wrong. Please try again.');return;}
+  var action=actionEl.value;
+  var note=noteEl.value.trim();
   if(!action){alert('Please select an action taken.');return;}
-  const user=currentUser();const now=Date.now();
-  const slaMs=getSLAMinutes(orders[idx].cat,orders[idx].sub)*60*1000;
+  if(!note){alert('Notes are required before closing.');return;}
+  var user=currentUser(),now=Date.now();
+  var slaMs=getSLAMinutes(orders[idx].cat,orders[idx].sub)*60*1000;
   orders[idx].status='closed';
   orders[idx].slaStatus=(now-orders[idx].created<=slaMs)?'met':'breached';
-  orders[idx].notes.push({text:'Escalation action: '+action+'. Job Closed by '+user+' (Escalation Team).',auto:true,by:'System',time:formatTime(now)});
+  orders[idx].notes.push({text:'Escalation action: '+action+'. Job Closed by '+user+' (Escalation Team).\n'+note,auto:true,by:user,time:formatTime(now)});
   render();
 }
 function addNote(idx){
-  const input=document.getElementById('note-input-'+idx);
-  const text=input.value.trim();if(!text) return;
-  orders[idx].notes.push({text,auto:false,by:currentUser(),time:formatTime(Date.now())});
-  input.value='';render();
+  var input=document.getElementById('note-input-'+idx);
+  var text=input.value.trim();if(!text) return;
+  orders[idx].notes.push({text:text,auto:false,by:currentUser(),time:formatTime(Date.now())});
+  // Save workflow field values before render
+  var saved={};
+  document.querySelectorAll('input[id],textarea[id],select[id]').forEach(function(el){
+    if(el.id&&el.id!=='current-user'&&el.id!=='f-cat'&&el.id!=='f-sub'&&el.id!=='f-station'&&el.id!=='f-fault'&&el.id!==('note-input-'+idx))saved[el.id]=el.value;
+  });
+  render();
+  Object.keys(saved).forEach(function(id){var el=document.getElementById(id);if(el)el.value=saved[id];});
 }
 function updateSubType(){
-  const cat=document.getElementById('f-cat').value;
-  document.getElementById('subtype-group').style.display=cat==='CVTS'?'block':'none';
+  document.getElementById('subtype-group').style.display=document.getElementById('f-cat').value==='CVTS'?'block':'none';
 }
 function openModal(){document.getElementById('modal').classList.add('open');updateSubType();}
 function closeModal(){document.getElementById('modal').classList.remove('open');}
 function addOrder(){
-  const cat=document.getElementById('f-cat').value;
-  const sub=cat==='CVTS'?document.getElementById('f-sub').value:null;
-  const station=document.getElementById('f-station').value.trim();
-  const fault=document.getElementById('f-fault').value.trim();
+  var cat=document.getElementById('f-cat').value;
+  var sub=cat==='CVTS'?document.getElementById('f-sub').value:null;
+  var station=document.getElementById('f-station').value.trim();
+  var fault=document.getElementById('f-fault').value.trim();
   if(!station||!fault){alert('Please fill in all fields.');return;}
-  const now=Date.now();
-  const id='WO-'+String(orders.length+1).padStart(3,'0');
-  orders.unshift({id,cat,sub,station,fault,status:'open',created:now,acknowledgedBy:null,acknowledgedAt:null,standbyBy:null,onsiteAt:null,actionTaken:null,outcome:null,partPending:null,slaStatus:'active',notes:[{text:'Work order created.',auto:true,by:'System',time:formatTime(now)}]});
+  var now=Date.now(),id='WO-'+String(orders.length+1).padStart(3,'0');
+  orders.unshift({id:id,cat:cat,sub:sub,station:station,fault:fault,status:'open',created:now,acknowledgedBy:null,acknowledgedAt:null,standbyBy:null,onsiteAt:null,actionTaken:null,outcome:null,partPending:null,slaStatus:'active',notes:[{text:'Work order created.',auto:true,by:'System',time:formatTime(now)}]});
   closeModal();
   document.getElementById('f-station').value='';
   document.getElementById('f-fault').value='';
   render();
 }
-setInterval(render,30000);
+setInterval(function(){
+  var saved={};
+  document.querySelectorAll("input[id],textarea[id],select[id]").forEach(function(el){
+    if(el.id&&el.id!=="current-user"&&el.id!=="f-cat"&&el.id!=="f-sub"&&el.id!=="f-station"&&el.id!=="f-fault")saved[el.id]=el.value;
+  });
+  render();
+  Object.keys(saved).forEach(function(id){var el=document.getElementById(id);if(el)el.value=saved[id];});
+},30000);
 render();
-// Show CVTS sub-nav by default
-document.getElementById('sub-nav').style.display='flex';
 </script>
 </body>
 </html>
